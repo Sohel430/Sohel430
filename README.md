@@ -118,5 +118,4 @@ Additional Skills:
 - 📧 Email: sohelrana01846157763@gmail.com)
 - 🔗 LinkedIn: https://www.linkedin.com/in/md-sohel-rana-3081aa341/
 - 💻 GitHub:https://github.com/Sohel430
-- 📉 Portfolio Link:https://sohel430.github.io/portfolio/
-
+- 📉 Portfolio Link:https://sohel430.github.io/Portfolio/
