@@ -32,7 +32,6 @@ Python & Data Analysis:
 - Data Visualization
 
  Power BI:
-- Power BI Desktop
 - Power Query
 - DAX
 - Data Modeling
